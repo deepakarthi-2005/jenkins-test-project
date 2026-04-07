@@ -1,7 +1,9 @@
 pipeline {
     agent any
+
     stages {
-         stage('Clone') {
+
+        stage('Clone') {
             steps {
                 echo "Cloning repository..."
             }
@@ -17,15 +19,7 @@ pipeline {
             steps {
                 echo "Running tests..."
             }
-        stage('Build') {
-            steps {
-                echo 'Building Project...'
-            }
         }
-        stage('Test') {
-            steps {
-                echo 'Testing Project...'
-            }
-        }
+
     }
 }
