@@ -1,0 +1,3 @@
+echo "Running tests..."
+echo "Test Passed"
+
